@@ -1,0 +1,26 @@
+2026-04-14 07:24:48,289 connectionpool.py DEBUG Starting new HTTPS connection (1): api.massive.com:443 urllib3.connectionpool 
+2026-04-14 07:24:49,308 connectionpool.py DEBUG https://api.massive.com:443 "GET /v3/reference/tickers?market=stocks&active=true&order=asc&limit=1000&sort=ticker&apiKey=LlwpFL92Rdqwzb2pBGITOvJgUbLQKEkk HTTP/1.1" 200 None urllib3.connectionpool 
+2026-04-14 07:24:49,813 script.py INFO Successfully loaded the first 1000 data root 
+2026-04-14 07:24:49,813 script.py INFO Requesting next tokens: https://api.massive.com/v3/reference/tickers?cursor=YWN0aXZlPXRydWUmYXA9MTAwMCZhcz0mbGltaXQ9MTAwMCZtYXJrZXQ9c3RvY2tzJm9yZGVyPWFzYyZzb3J0PXRpY2tlcg root 
+2026-04-14 07:24:49,814 connectionpool.py DEBUG Starting new HTTPS connection (1): api.massive.com:443 urllib3.connectionpool 
+2026-04-14 07:24:50,629 connectionpool.py DEBUG https://api.massive.com:443 "GET /v3/reference/tickers?cursor=YWN0aXZlPXRydWUmYXA9MTAwMCZhcz0mbGltaXQ9MTAwMCZtYXJrZXQ9c3RvY2tzJm9yZGVyPWFzYyZzb3J0PXRpY2tlcg&apiKey=LlwpFL92Rdqwzb2pBGITOvJgUbLQKEkk HTTP/1.1" 200 None urllib3.connectionpool 
+2026-04-14 07:24:51,290 script.py INFO Successfully loaded 2000 data root 
+2026-04-14 07:24:51,290 script.py INFO Requesting next tokens: https://api.massive.com/v3/reference/tickers?cursor=YWN0aXZlPXRydWUmYXA9MjAwMCZhcz0mbGltaXQ9MTAwMCZtYXJrZXQ9c3RvY2tzJm9yZGVyPWFzYyZzb3J0PXRpY2tlcg root 
+2026-04-14 07:24:51,292 connectionpool.py DEBUG Starting new HTTPS connection (1): api.massive.com:443 urllib3.connectionpool 
+2026-04-14 07:24:52,232 connectionpool.py DEBUG https://api.massive.com:443 "GET /v3/reference/tickers?cursor=YWN0aXZlPXRydWUmYXA9MjAwMCZhcz0mbGltaXQ9MTAwMCZtYXJrZXQ9c3RvY2tzJm9yZGVyPWFzYyZzb3J0PXRpY2tlcg&apiKey=LlwpFL92Rdqwzb2pBGITOvJgUbLQKEkk HTTP/1.1" 200 None urllib3.connectionpool 
+2026-04-14 07:24:52,879 script.py INFO Successfully loaded 3000 data root 
+2026-04-14 07:24:52,879 script.py INFO Requesting next tokens: https://api.massive.com/v3/reference/tickers?cursor=YWN0aXZlPXRydWUmYXA9MzAwMCZhcz0mbGltaXQ9MTAwMCZtYXJrZXQ9c3RvY2tzJm9yZGVyPWFzYyZzb3J0PXRpY2tlcg root 
+2026-04-14 07:24:52,880 connectionpool.py DEBUG Starting new HTTPS connection (1): api.massive.com:443 urllib3.connectionpool 
+2026-04-14 07:24:53,698 connectionpool.py DEBUG https://api.massive.com:443 "GET /v3/reference/tickers?cursor=YWN0aXZlPXRydWUmYXA9MzAwMCZhcz0mbGltaXQ9MTAwMCZtYXJrZXQ9c3RvY2tzJm9yZGVyPWFzYyZzb3J0PXRpY2tlcg&apiKey=LlwpFL92Rdqwzb2pBGITOvJgUbLQKEkk HTTP/1.1" 200 None urllib3.connectionpool 
+2026-04-14 07:24:54,186 script.py INFO Successfully loaded 4000 data root 
+2026-04-14 07:24:54,187 script.py INFO Requesting next tokens: https://api.massive.com/v3/reference/tickers?cursor=YWN0aXZlPXRydWUmYXA9NDAwMCZhcz0mbGltaXQ9MTAwMCZtYXJrZXQ9c3RvY2tzJm9yZGVyPWFzYyZzb3J0PXRpY2tlcg root 
+2026-04-14 07:24:54,188 connectionpool.py DEBUG Starting new HTTPS connection (1): api.massive.com:443 urllib3.connectionpool 
+2026-04-14 07:24:55,113 connectionpool.py DEBUG https://api.massive.com:443 "GET /v3/reference/tickers?cursor=YWN0aXZlPXRydWUmYXA9NDAwMCZhcz0mbGltaXQ9MTAwMCZtYXJrZXQ9c3RvY2tzJm9yZGVyPWFzYyZzb3J0PXRpY2tlcg&apiKey=LlwpFL92Rdqwzb2pBGITOvJgUbLQKEkk HTTP/1.1" 200 None urllib3.connectionpool 
+2026-04-14 07:24:55,761 script.py INFO Successfully loaded 5000 data root 
+2026-04-14 07:24:55,762 script.py INFO Requesting next tokens: https://api.massive.com/v3/reference/tickers?cursor=YWN0aXZlPXRydWUmYXA9NTAwMCZhcz0mbGltaXQ9MTAwMCZtYXJrZXQ9c3RvY2tzJm9yZGVyPWFzYyZzb3J0PXRpY2tlcg root 
+2026-04-14 07:24:55,763 connectionpool.py DEBUG Starting new HTTPS connection (1): api.massive.com:443 urllib3.connectionpool 
+2026-04-14 07:24:56,713 connectionpool.py DEBUG https://api.massive.com:443 "GET /v3/reference/tickers?cursor=YWN0aXZlPXRydWUmYXA9NTAwMCZhcz0mbGltaXQ9MTAwMCZtYXJrZXQ9c3RvY2tzJm9yZGVyPWFzYyZzb3J0PXRpY2tlcg&apiKey=LlwpFL92Rdqwzb2pBGITOvJgUbLQKEkk HTTP/1.1" 429 207 urllib3.connectionpool 
+2026-04-14 07:24:56,716 script.py ERROR 429 Too Many Requests: Rate limit exceeded. root 
+2026-04-14 07:24:56,716 script.py INFO Total Data Loaded: 5000 root 
+2026-04-14 07:24:56,716 script.py INFO Loading 5000 into csv........ root 
+2026-04-14 07:24:56,741 script.py INFO Sucessfully Loaded 5000 into csv file root 
